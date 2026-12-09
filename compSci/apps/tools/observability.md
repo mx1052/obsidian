@@ -49,4 +49,11 @@ flowchart TB
     style SERVICES fill:transparent,stroke:transparent
     style OBS fill:#FFFFFF,stroke:#EEEEEE,stroke-width:1px
 ```
+# 一、可观测性三大支柱
+| 数据类型    | 中文   | 主要解决的问题  |
+| ------- | ---- | -------- |
+| Metrics | 指标   | 系统是否正常？  |
+| Traces  | 链路追踪 | 请求在哪里变慢？ |
+| Logs    | 日志   | 具体发生了什么？ |
 
+# 二、
