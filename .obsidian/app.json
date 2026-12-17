@@ -1,6 +1,6 @@
 {
   "promptDelete": false,
-  "showLineNumber": false,
+  "showLineNumber": true,
   "showInlineTitle": true,
   "readableLineLength": false,
   "alwaysUpdateLinks": true,
@@ -11,5 +11,10 @@
     "downscalePercent": 100
   },
   "showUnsupportedFiles": false,
-  "strictLineBreaks": true
+  "strictLineBreaks": true,
+  "showIndentGuide": true,
+  "rightToLeft": false,
+  "autoPairMarkdown": true,
+  "smartIndentList": true,
+  "vimMode": false
 }
