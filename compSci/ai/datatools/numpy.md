@@ -5,16 +5,15 @@
 ## 1.  Create Ndarray
 
 `np.array()`
-
 `np.arange()`
-
-- np.linspace()
-- np.random()
-
-- np.zeros()
-- np.ones()
-- np.empty()
-- np.eye()
+`np.linspace()`
+`np.logspace()`
+`np.random()`
+`np.zeros()`
+`np.ones()`
+`np.empty()`
+`np.eye()`  
+生成单位矩阵
 ## 2.  Attributes
 nd.
 
