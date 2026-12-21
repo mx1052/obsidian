@@ -5,17 +5,26 @@
 ## 1.  Create Ndarray
 
 `np.array()`
-`np.arange()`
-`np.linspace()`
+`np.arange()` 
+`np.linspace()` 
 `np.logspace()`
 `np.random()`
 `np.zeros()`
 `np.ones()`
-`np.empty()`
-`np.eye()`  
-生成单位矩阵
+`np.empty()` 
+
+
+`np.eye()`
+
+单位矩阵：对角线为1，其他都为0的矩阵。eye是生成单位矩阵的函数。  
+numpy.eye(N, M=None, k=0, dtype=<class 'float'>, order='C', *, like=None)  
+
+`np.identify()`
+
+
 ## 2.  Attributes
-nd.
+nd.ndim # 返回ndarray维度N  
+nd.dtype # 返回ndarray的
 
 ## 3. Transform Shapes
 
