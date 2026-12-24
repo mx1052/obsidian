@@ -12,7 +12,15 @@
 `np.zeros()`
 `np.ones()`
 `np.empty()` 
+np.column_stack  
+把多个一维或二维数组**按列拼接**成一个二维数组：每个输入变成结果的一列。
+核心行为：
+1. 一维数组 -> 每列；
+2. 二维数组 -> 按列横向拼接，相当于np.hstack；
+3. 
 
+np.vstack()
+np.hstack()
 
 `np.eye()`
 
@@ -28,4 +36,12 @@ nd.dtype # 返回ndarray的
 
 ## 3. Transform Shapes
 
-## 4. Indexing
+## 4. Indexing And Slicing
+**核心原则：**
+1. 标量整数消轴；
+2. 切片、省略号保留轴；
+3. None 增轴；
+4. 单个花式索引保留轴，多个花式索引可能合并降维；
+5. 整数组布尔索引返回一维，按轴布尔索引保留其他轴，布尔标量索引增轴。
+### Fancy Indexing
+
